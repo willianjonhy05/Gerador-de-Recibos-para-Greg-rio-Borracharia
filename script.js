@@ -200,7 +200,7 @@ function carregarEstadoSessao() {
 // ==========================================================================
 function renderizarVisualizacaoA4() {
   // 1. Dados do Tomador integrados diretamente no parágrafo declaratório
-  const tomadorNome = appState.tomador.nome.trim();
+  const tomadorNome = appState.tomador.nome.trim().toUpperCase();
   const tomadorDoc = appState.tomador.documento.trim();
   const tomadorCid = appState.tomador.cidade.trim();
 
